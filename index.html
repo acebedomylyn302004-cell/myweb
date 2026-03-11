@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MyPortfolio | Mylyn Acebedo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="MA.png">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#projects">My Project</a>
+    <a href="#about">About Me</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="fade-in">
+    <div class="profile-pic">
+        <img src="mylyn.jpg" alt="Mylyn Acebedo">
+    </div>
+
+    <div class="home-text">
+        <h1>Hey I'm <span>Mylyn</span></h1>
+        <p>I read, I watch, I create…</p>
+        <p>And I try to make sense of the world in my own way.</p>
+        <p class="portfolio-line"><strong>This is my portfolio — feel free to explore!</strong></p>
+        <a href="#projects" class="btn">View Project</a>
+    </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="fade-in">
+    <h2>My Project</h2>
+
+    <div class="projects-container">
+        <!-- Project 1 -->
+        <div class="project-profile-card">
+            <img src="sort.png" class="project-logo" alt="Project Logo">
+            <p class="project-statement">
+                <strong>Wet & Dry Waste Sorting Machine</strong> – 
+                Sorttech is a wet & dry waste sorting machine designed to help people separate waste 
+                correctly with less effort. It uses sensors to detect if the waste is wet or dry 
+                and automatically sorts it into the proper bin.
+            </p>
+            <button class="view-more-btn" data-modal="modal1">View More</button>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-profile-card">
+            <img src="diorama1.jpeg" class="project-logo" alt="Project Logo">
+            <p class="project-statement">
+                <strong>Diorama Project</strong> – 
+                This diorama shows a smart city that uses solar panels and wind turbines 
+                for clean energy. It includes important buildings like a hospital, school, 
+                and police station to support the community.
+            </p>
+            <button class="view-more-btn" data-modal="modal2">View More</button>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-profile-card">
+            <img src="skin.png" class="project-logo" alt="Project Logo">
+            <p class="project-statement">
+                <strong>Skin Care Brochure</strong> – 
+                This skincare brochure provides essential tips and product information 
+                to help you achieve healthy, glowing skin through a simple daily routine.
+            </p>
+            <button class="view-more-btn" data-modal="modal3">View More</button>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-profile-card">
+            <img src="glow.png" class="project-logo" alt="Project Logo">
+            <p class="project-statement">
+                <strong>Mind Glow Gummies</strong> – 
+                Personalized vitamin gummies that help students
+                 and young adults reduce stress, sleep, boost energy.
+            </p>
+            <button class="view-more-btn" data-modal="modal4">View More</button>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-profile-card">
+            <img src="bucket.png" class="project-logo" alt="Project Logo">
+            <p class="project-statement">
+                <strong>Counting Sort vs. Bucket Sort</strong> – 
+                This research compares Bucket Sort, which distributes data into groups, 
+                and Counting Sort, which calculates the frequency of values to organize 
+                information efficiently.
+            </p>
+            <button class="view-more-btn" data-modal="modal5">View More</button>
+        </div>
+    </div>
+
+    <!-- ================= MODALS ================= -->
+
+    <!-- Project 1 Modal -->
+    <div class="modal" id="modal1">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Wet & Dry Waste Sorting Machine</h3>
+
+            <div class="project-section">
+                <h4>Project1</h4>
+                <div class="vertical-images">
+                    <div class="image-item">
+                        <img src="frontB.png" alt="Front Brochure">
+                        <p class="caption">Front</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="backB.png" alt="Back Brochure">
+                        <p class="caption">Back</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-section">
+                <h4>Details</h4>
+                <div class="vertical-images">
+                    <div class="image-item">
+                        <img src="waste.png" alt="Introduction">
+                        <p class="caption">Introduction</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="features.png" alt="Features">
+                        <p class="caption">Features</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="objective.png" alt="Objectives">
+                        <p class="caption">Objectives</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-section">
+                <h4>Whole Project</h4>
+                <div class="vertical-images">
+                    <div class="image-item">
+                        <img src="picture1.png" alt="Overview 1">
+                        <p class="caption">Overview 1</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="picture2.png" alt="Overview 2">
+                        <p class="caption">Overview 2</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Project 2 Modal -->
+    <div class="modal" id="modal2">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Diorama Project</h3>
+
+            <div class="project-section">
+                <h4>Project2</h4>
+                <div class="vertical-images">
+                    <div class="image-item">
+                        <img src="diorama1.jpeg" alt="picture1">
+                        <p class="caption">close-up shot</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="diorama2.jpeg" alt="picture2">
+                        <p class="caption">medium shot</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="diorama3.jpeg" alt="picture3">
+                        <p class="caption">bird's eye view shot</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Project 3 Modal -->
+    <div class="modal" id="modal3">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Skin Care Brochure</h3>
+
+            <div class="project-section">
+                <h4>Project3</h4>
+                <div class="vertical-images">
+                    <div class="image-item">
+                        <img src="b2.png" alt="picture1">
+                        <p class="caption">brochure1</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="b3.png" alt="picture2">
+                        <p class="caption">brochure2</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="b4.png" alt="picture3">
+                        <p class="caption">brochure3</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Project 4 Modal -->
+    <div class="modal" id="modal4">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Mind Glow Gummies</h3>
+
+            <div class="project-section">
+                <h4>project4</h4>
+                <div class="vertical-images">
+                    <div class="image-item">
+                        <img src="start1.png" alt="picture1">
+                        <p class="caption">picture1</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="start2.png" alt="picture2">
+                        <p class="caption">picture2</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="start3.png" alt="picture3">
+                        <p class="caption">picture3</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Project 5 Modal -->
+    <div class="modal" id="modal5">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Counting Sorting vs. Bucket Sorting Research</h3>
+
+            <div class="project-section">
+                <h4>project5</h4>
+                <div class="vertical-images">
+                    <div class="image-item">
+                        <img src="search1.png" alt="picture1">
+                        <p class="caption">introduction</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="search2.png" alt="picture2">
+                        <p class="caption">Counting Sort</p>
+                    </div>
+                    <div class="image-item">
+                        <img src="search3.png" alt="picture3">
+                        <p class="caption">Bucket Sort</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- ================= ABOUT ME================= -->
+<section id="about" class="fade-in">
+    <div class="about-container">
+
+        <!-- LEFT SIDE: PROFILE PICTURE -->
+          <h2>About Me</h2>
+        <div class="about-image">
+            <div class="profile-container">
+                <img src="mymy.jpg" alt="Mylyn Acebedo">
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE: INTRO TEXT -->
+        <div class="about-text">
+            <h3>Hi! I’m Mylyn Acebedo.</h3>
+            <p>
+                I’m a Computer Science student who loves learning and discovering new things.
+                I’m curious about the world around me and enjoy exploring different ideas and experiences.
+            </p>
+
+            <h4>Hobbies</h4>
+            <p>
+                I love reading, sleeping, and watching movies. Reading allows me to explore new
+                stories and worlds, while sleeping and relaxing help me recharge.
+                Watching movies is one of my favorite ways to enjoy storytelling and have fun.
+            </p>
+
+            <h4>Personal Interests</h4>
+            <p>
+                I enjoy exploring new ideas and learning different things. I also love manga and books — 
+                they are some of my favorite ways to dive into interesting stories and characters.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- FAVORITE BOOKS SECTION -->
+    <div class="favorite-books">
+        <h3>My Favorite Books</h3>
+
+        <div class="books-container">
+            <div class="book-item">
+                <img src="lets.png" alt="Favorite Book 1">
+                <p class="book-title">The Let Them Theory</p>
+            </div>
+
+            <div class="book-item">
+                <img src="gentle.png" alt="Favorite Book 2">
+                <p class="book-title">A Gentle Reminder</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MOTTO SECTION -->
+    <div class="motto-section">
+        <h3>My Motto</h3>
+        <p class="motto-quote">“Let Them,Let Me.”</p>
+        <p>
+            It reminds me not to control the people around me because it can bring stress and anxiety.
+            “Let them” means letting others do what they want, and “Let me” is about choosing how I
+            respond to situations calmly and confidently. This mindset helps me stay relaxed and focused in life.
+        </p>
+    </div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="fade-in">
+    <h2>Get In Touch</h2>
+
+    <div class="contact-container">
+
+        <!-- Email Display -->
+        <div class="contact-box">
+            <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-text">
+                <h4>Email</h4>
+                <p>acebedo011@gmail.com</p>
+            </div>
+        </div>
+
+        <!-- Mobile -->
+        <div class="contact-box">
+            <div class="contact-icon">
+                <i class="fas fa-phone-alt"></i>
+            </div>
+            <div class="contact-text">
+                <h4>Mobile</h4>
+                <a href="tel:+6393612122556">093612122556</a>
+            </div>
+        </div>
+
+        <!-- Facebook -->
+        <div class="contact-box">
+            <div class="contact-icon">
+                <i class="fab fa-facebook-f"></i>
+            </div>
+            <div class="contact-text">
+                <h4>Facebook</h4>
+                <a href="https://www.facebook.com/acbdo.myl/" target="_blank">
+                    Visit My Profile
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= SCRIPT ================= -->
+<script src="script.js"></script>
+</body>
+</html>
